@@ -1,1 +1,8 @@
-{ "name": "brot-pnp-open", "private": true, "type": "module" }
+{
+  "name": "brot-pnp-open",
+  "private": true,
+  "type": "module",
+  "author": "Doug Bristor <dougbristor@gmail.com>",
+  "repository": "github:dougbristor/brot-pnp-open",
+  "homepage": "https://github.com/dougbristor/brot-pnp-open"
+}

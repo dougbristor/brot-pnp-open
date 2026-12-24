@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/brot-pnp-open
 """woodlouse: the brot's assimilating compute.
 
 A brotette (a fork) sends a claim as a new folder claims/<id>/ holding exactly two files:
