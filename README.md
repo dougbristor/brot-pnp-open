@@ -58,3 +58,5 @@ python3 assimilate/woodlouse.py verify claims/<id>
 Standard library only. `cd blocks/<name> && node conform.mjs` runs a block's conformance check.
 
 License: MIT.
+
+Doug Bristor, bristorbrot.org

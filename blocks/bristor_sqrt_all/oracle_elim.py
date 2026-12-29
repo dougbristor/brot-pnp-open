@@ -1,5 +1,6 @@
+# SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/bristorbrot · bristorbrot.org — attribution requested, not required
 # Oracle for bristor_sqrt_all: exact elimination (two orders, complementary blind spots). Copied from
-# aicolab/tmp/rcm/inverse_count/elim.py (insights 2026-10-19). Builds the table and the conformance vectors.
+# an earlier script of insights (2026-10-19). Builds the table and the conformance vectors.
 # Two eliminations of B(w)=t with different blind spots (T-049 B2: B=(x²−y²−z², y(2x−z), z(2x+y))).
 #  A: x from eq2 (divides by y) -> Res_z -> poly in y.   blind where a root has y=0 (t2=0)
 #  B: x from eq3 (divides by z) -> Res_y -> poly in z.   blind where a root has z=0 (t3=0)
